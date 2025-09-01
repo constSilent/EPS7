@@ -1,0 +1,216 @@
+[2025-08-29 06:39:43] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 06:42:51] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 06:43:07] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 06:43:27] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 06:44:19] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 06:46:25] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 06:46:59] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 06:47:08] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 06:47:32] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 06:48:18] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 06:49:02] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 07:08:41] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 08:10:36] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 10:14:25] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 12:33:52] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 16:50:57] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 17:01:54] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 18:53:48] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-29 20:48:08] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-30 09:28:10] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-30 13:46:27] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-30 18:29:36] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-31 01:09:10] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-31 09:37:42] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-31 17:00:40] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-31 19:07:39] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+[2025-08-31 19:07:50] ERROR vision find_faction 187: Faction Detection Error: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.
+Traceback (most recent call last):
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 183, in find_faction
+    all_points, detection_image = self.vision_process(
+                                  ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\zimny\klk\evepingscanner2.0\evealert\tools\vision.py", line 81, in vision_process
+    raise RegionSizeError(
+evealert.exceptions.RegionSizeError: Detection Faction Error: Region is smaller than Detection Region please make a larger Area.

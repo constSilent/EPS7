@@ -1,0 +1,10 @@
+{
+  "log_level": "INFO",
+  "logger_levels": {
+    "main": "INFO",
+    "alert": "INFO",
+    "menu": "INFO",
+    "tools": "INFO",
+    "test": "INFO"
+  }
+}
